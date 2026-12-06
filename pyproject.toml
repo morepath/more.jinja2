@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "more.jinja2"
-version = "1.0.0"
+version = "1.0.1.dev0"
 dynamic = ["readme"]
 description = "Jinja2 template integration for Morepath"
 license = "BSD-3-Clause"
